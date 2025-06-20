@@ -6,7 +6,7 @@ edition = "2021"
 [dependencies]
 anyhow = "1.0"
 fibonacci-methods = { path = "methods" }
-risc0-zkvm = { version = "^2.0.1" }
+risc0-zkvm = { version = "^2.1.0" }
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 oxrdf = { version = "0.2.4" }
 oxttl = { version = "0.1.7" }
