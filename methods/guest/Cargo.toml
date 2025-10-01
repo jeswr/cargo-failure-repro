@@ -7,7 +7,7 @@ edition = "2021"
 
 [dependencies]
 nalgebra = "0.32"
-risc0-zkvm = { version = "2.0.1", default-features = false, features = [
+risc0-zkvm = { version = "2.3.2", default-features = false, features = [
   "std",
 ] }
 bs58 = "0.5.1"
